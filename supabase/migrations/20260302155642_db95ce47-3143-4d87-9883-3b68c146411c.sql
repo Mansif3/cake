@@ -1,0 +1,1 @@
+ALTER TABLE public.site_settings ADD COLUMN show_gender_filter boolean NOT NULL DEFAULT true;

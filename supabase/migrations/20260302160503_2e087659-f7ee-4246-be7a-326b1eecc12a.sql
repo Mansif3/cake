@@ -1,0 +1,1 @@
+ALTER TABLE public.site_settings ADD COLUMN service_highlights jsonb NOT NULL DEFAULT '[{"icon":"Truck","label":"Cash On Delivery"},{"icon":"RotateCcw","label":"Instant Return"},{"icon":"Clock","label":"Fast Delivery"},{"icon":"BadgePercent","label":"Best Price Deal"}]'::jsonb;

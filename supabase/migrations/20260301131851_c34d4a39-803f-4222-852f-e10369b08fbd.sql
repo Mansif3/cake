@@ -1,0 +1,1 @@
+ALTER TABLE public.site_settings ADD COLUMN payment_methods jsonb DEFAULT '[{"name":"Bkash","number":""},{"name":"Nagad","number":""},{"name":"Upay","number":""},{"name":"Rocket","number":""}]'::jsonb;

@@ -1,0 +1,1 @@
+ALTER TABLE public.site_settings ADD COLUMN delivery_charge numeric DEFAULT 0;
